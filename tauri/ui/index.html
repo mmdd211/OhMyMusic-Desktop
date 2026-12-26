@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OhMyMusic · Tauri Probe</title>
+  <link rel="stylesheet" href="probe.css">
+  <script src="probe.js" defer></script>
+</head>
+<body>
+  <div id="glow" aria-hidden="true"></div>
+  <main>
+    <aside id="nav"><strong>OhMyMusic</strong><div>Local library</div><small>10,000 test tracks</small></aside>
+    <section id="library">
+      <header><div id="art" aria-hidden="true"></div><div><h1>Listening room</h1><p>Local playback and rendering probe</p></div></header>
+      <div id="actions">
+        <button id="cover">Cover F2</button>
+        <button id="theme">Theme F3</button>
+        <button id="queue-toggle">Queue F4</button>
+        <button id="glass">Glass on</button>
+      </div>
+      <div id="list" tabindex="0" aria-label="Reference tracks"><div id="virtual-space"><div id="rows"></div></div></div>
+    </section>
+    <aside id="queue" hidden><strong>Play queue</strong><small>Local audio fixture</small></aside>
+  </main>
+  <footer>
+    <button id="play">Play / pause</button>
+    <button id="seek">+5 s</button>
+    <span id="status" role="status">Ready for test playback</span>
+  </footer>
+</body>
+</html>

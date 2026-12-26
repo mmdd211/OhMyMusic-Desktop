@@ -1,0 +1,9 @@
+/.validation/
+/compose/.gradle/
+/compose/.kotlin/
+/compose/build/
+/tauri/node_modules/
+/tauri/src-tauri/target/
+/tauri/src-tauri/gen/
+/.idea/
+*.iml

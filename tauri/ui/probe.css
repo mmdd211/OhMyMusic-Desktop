@@ -1,0 +1,33 @@
+@property --accent { syntax: "<color>"; inherits: true; initial-value: #6657c8; }
+* { box-sizing: border-box; }
+body { --base: #141320; --ink: #f6f1ff; --surface: #312b4880; --accent: #6657c8;
+  position: relative; isolation: isolate; height: 100vh; padding: 26px; margin: 0;
+  display: flex; flex-direction: column; gap: 18px; overflow: hidden;
+  background: var(--base); color: var(--ink); transition: --accent .35s; font: 14px "Segoe UI", sans-serif; }
+body.light { --base: #f3eef7; --ink: #231e37; --surface: #ffffffa8; }
+#glow { position: absolute; inset: -54px; z-index: -1; pointer-events: none;
+  background: radial-gradient(circle 620px, color-mix(in srgb, var(--accent) 60%, transparent), transparent);
+  filter: blur(54px); }
+main { display: flex; min-height: 0; flex: 1; gap: 18px; }
+aside, #list, footer { background: var(--surface); border-radius: 20px; }
+aside { width: 158px; padding: 19px; flex: none; }
+aside strong { display: block; font-size: 18px; margin-bottom: 30px; }
+aside small { display: block; opacity: .65; margin-top: 8px; }
+#library { min-width: 0; min-height: 0; flex: 1; display: flex; flex-direction: column; gap: 12px; }
+header { display: flex; align-items: center; gap: 18px; padding: 20px; border-radius: 20px; color: white;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 32%, transparent)); }
+#art { width: 92px; height: 92px; flex: none; border-radius: 15px;
+  background: radial-gradient(circle at 45% 45%, #fff9, var(--accent), #151529); }
+h1 { font-size: 28px; margin: 0; }
+p { opacity: .76; margin: 8px 0 0; }
+#actions, footer { display: flex; gap: 8px; align-items: center; }
+button { color: inherit; background: var(--surface); border: 0; border-radius: 10px;
+  font: 600 13px "Segoe UI", sans-serif; cursor: pointer; padding: 9px 12px; }
+button:focus-visible { outline: 2px solid var(--accent); }
+#list { flex: 1; min-height: 0; overflow: auto; }
+#virtual-space { position: relative; height: 390000px; }
+#rows { position: absolute; inset-inline: 12px; }
+.track { display: grid; align-items: center; height: 39px; grid-template-columns: 42px 1fr auto; }
+.track small { opacity: .65; }
+footer { padding: 14px; border: 1px solid #ece3ff14; }
+#play { background: var(--accent); color: white; }
